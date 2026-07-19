@@ -17,5 +17,5 @@ published: true
 없는게 없네
 
 <br>
-<img src="/img/thought/2026-07-19-thought_GotFromDaiso" >
+<img src="/img/thought/2026-07-19-thought_GotFromDaiso.jpg" >
 <br>
